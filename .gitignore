@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+dados/
+*.docx
+PROJETO_INTEGRADO_SINTESE_DADOS_ALUNO.pdf
